@@ -5,6 +5,7 @@ import "./Home.css"
 import AboutMe from "../../components/AboutMe/AboutMe"
 import FeaturedProject from "../../components/FeaturedProject/FeaturedProject"
 import { Category } from "../../components/FeaturedProject/FeaturedProject"
+import bakkiebewustShowcase from "../../assets/project-showcases/bakkie-bewust.webp"
 
 export default function Home() {
     return (
@@ -23,7 +24,7 @@ export default function Home() {
                 title="Bakkie Bewust"
                 description="Lorem ipsum blah blah"
                 skillsUsed={["html", "css"]}
-                showcaseImagePath="src\assets\project-showcases\bakkie-bewust.webp"
+                showcaseImagePath={bakkiebewustShowcase}
                 url="https://bakkiebewust.tobiastenhunen.com/"
             />
             <FeaturedProject
@@ -31,7 +32,7 @@ export default function Home() {
                 title="Bakkie Bewust"
                 description="Lorem ipsum blah blah"
                 skillsUsed={["html", "css"]}
-                showcaseImagePath="src\assets\project-showcases\bakkie-bewust.webp"
+                showcaseImagePath={bakkiebewustShowcase}
                 url="https://bakkiebewust.tobiastenhunen.com/"
             />
         </>
