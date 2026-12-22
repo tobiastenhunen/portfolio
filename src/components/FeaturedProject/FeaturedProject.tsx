@@ -21,7 +21,7 @@ export default function FeaturedProject(
         backgroundColor: `${category === Category.Development ? "var(--web-primary)" : "var(--design-primary)"}`
     }
 
-    return <div className="featured-project appear-animation">
+    return <div className="featured-project appear-animation appear-stay">
         <a href={url}><img src={showcaseImagePath}/></a>
         <div className="featured-project-info">
             <span

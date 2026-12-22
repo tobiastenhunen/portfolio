@@ -2,6 +2,9 @@ import "./appear.css"
 
 const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
+        if (
+            entry.target.classList.contains("appear")
+            && entry.target.classList.contains("appear-stay")) {return}
         entry.target.classList.toggle("appear", entry.isIntersecting)
         }
     )
