@@ -27,7 +27,7 @@ export default function Skills() {
                         <SkillCell skillName="InDesign" color="#F73163" backgroundColor="#47021E" appearRight></SkillCell>
                         <SkillCell skillName="Figma" color="white" backgroundColor="#1E1E1E" appearRight></SkillCell>
                         <SkillCell skillName="Blender" color="white" backgroundColor="#E37200" appearRight></SkillCell>
-                        <SkillCell skillName="Reaper" color="white" backgroundColor="#B86651" appearRight></SkillCell>
+                        <SkillCell skillName="FL Studio" color="white" backgroundColor="#2f641d" appearRight></SkillCell>
                     </ul>
                 </div>
             </div>
