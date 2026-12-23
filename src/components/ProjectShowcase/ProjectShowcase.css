@@ -1,0 +1,17 @@
+
+.image-text-view-button {
+    cursor: pointer;
+    border: none;
+    font-weight: 600;
+    padding: 10px 20px;
+    /*background-color: var(--primary-color);*/
+    border: 5px solid var(--primary-color);
+    color: var(--fg);
+    width: fit-content;
+    min-height: 50px;
+    transition: padding 0.3s;
+}
+
+.image-text-view-button:hover {
+    padding: 10px 30px;
+}

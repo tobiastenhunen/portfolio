@@ -15,18 +15,28 @@
     flex-direction: row;
 }
 
+.image-text.horizontal.mirrored {
+    flex-direction: row-reverse;
+}
+
 .image-text img {
     border: 10px solid var(--primary-color);
     max-width: 100%;
+    z-index: 1;
 }
 
 @media (max-width: 480px) {
     .image-text.horizontal {
         flex-direction: column;
         gap: 20px;
+        flex-direction: row;
     }
 
     .image-text.horizontal *:not(img) {
         padding: 0 5%;
+    }
+
+    .vertical-text-container {
+        max-width: 80%;
     }
 }
