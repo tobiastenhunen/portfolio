@@ -1,0 +1,32 @@
+.image-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+}
+
+.image-text * {
+    min-width: 0;
+    flex: 1;
+}
+
+.image-text.horizontal {
+    gap: 10%;
+    flex-direction: row;
+}
+
+.image-text img {
+    border: 10px solid var(--primary-color);
+    max-width: 100%;
+}
+
+@media (max-width: 480px) {
+    .image-text.horizontal {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .image-text.horizontal *:not(img) {
+        padding: 0 5%;
+    }
+}
