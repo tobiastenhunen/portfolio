@@ -1,16 +1,11 @@
 import Banner from "../../components/Banner/Banner";
-import ProjectTile from "../../components/ProjectTile/ProjectTile";
 import "./WebProjects.css"
 
 // Project images
-import bakkieBewust from "../../assets/project-showcases/bakkie-bewust.webp"
-import bauhaus from "../../assets/project-showcases/bauhaus.webp"
-import nature from "../../assets/project-showcases/nature.webp"
 import ImageText from "../../components/ImageText/ImageText";
 
 import dawShowcase from "../../assets/project-showcases/daw.webp"
 import natureShowcase from "../../assets/project-showcases/nature.webp"
-import { Link } from "react-router-dom";
 
 export default function WebProjects() {
     return (
