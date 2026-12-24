@@ -15,3 +15,9 @@
 .image-text-view-button:hover {
     padding: 10px 30px;
 }
+
+.project-showcase-img {
+    max-height: 500px;
+    object-position: center;
+    object-fit: cover;
+}
