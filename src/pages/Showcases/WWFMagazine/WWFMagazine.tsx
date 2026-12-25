@@ -6,6 +6,10 @@ import spread2 from "../../../assets/project-showcases/magazine/spread2.webp"
 import spread3 from "../../../assets/project-showcases/magazine/spread3.webp"
 import spread4 from "../../../assets/project-showcases/magazine/spread4.webp"
 import spread5 from "../../../assets/project-showcases/magazine/spread5.webp"
+import spread6 from "../../../assets/project-showcases/magazine/spread6.webp"
+import spread7 from "../../../assets/project-showcases/magazine/spread7.webp"
+import spread8 from "../../../assets/project-showcases/magazine/spread8.webp"
+import spread9 from "../../../assets/project-showcases/magazine/spread9.webp"
 
 const spreads = [
     spread1,
@@ -13,6 +17,10 @@ const spreads = [
     spread3,
     spread4,
     spread5,
+    spread6,
+    spread7,
+    spread8,
+    spread9,
 ]
 
 export default function WWFMagazine() {
@@ -32,5 +40,6 @@ export default function WWFMagazine() {
                 onClick={() => setImageIndex(imageIndex + 1)}
             />
         </div>
+        <p className="page-number">{`${imageIndex + 1}/${spreads.length}`}</p>
     </article>
 }

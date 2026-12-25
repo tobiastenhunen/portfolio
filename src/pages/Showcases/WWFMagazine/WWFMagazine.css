@@ -6,12 +6,11 @@
     align-items: center;
     filter: drop-shadow(0 0 16px rgba(0, 0, 0, 0.7));
     padding: 10em 4em;
-
 }
 
 .magazine-container img {
-    width: 80vw;
-    height: auto;
+    width: auto;
+    max-height: 60vh;
 }
 
 .slide-arrows button{
@@ -21,6 +20,11 @@
     background: none;
     font-size: 1.5em;
     color: var(--primary-color);
+    transition: filter 0.2s;
+}
+
+.slide-arrows button:disabled {
+    filter: grayscale(1);
 }
 
 .slide-arrows button::before {
@@ -38,4 +42,11 @@
     right: 0.5em;
     top: 50%;
     transform: rotateY(180deg);
+}
+
+@media (max-width: 730px) {
+    .magazine-container img {
+        width: auto;
+        max-height: 40vh;
+    }
 }
