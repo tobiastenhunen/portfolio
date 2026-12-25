@@ -11,7 +11,7 @@ export default function DesignProjects() {
             <ProjectShowcase
                 title="WWF Magazine"
                 imageUrl={magazineShowcase}
-                href="/design-projecten"
+                href="/design/wwf-magazine"
             >
                 <p>
                     Een magazine in de stijl van WWF.

@@ -5,6 +5,7 @@ import WebProjects from "./pages/WebProjects/WebProjects"
 import Layout from "./layouts/Layout"
 import PageNotFound from "./pages/PageNotFound/PageNotFound"
 import DesignProjects from "./pages/DesignProjects/DesignProjects"
+import WWFMagazine from "./pages/Showcases/WWFMagazine/WWFMagazine"
 
 const routers = createBrowserRouter([
     {
@@ -15,6 +16,7 @@ const routers = createBrowserRouter([
             {path: "mijn-werk", element: <CategorySelect />},
             {path: "web-projecten", element: <WebProjects />},
             {path: "design-projecten", element: <DesignProjects />},
+            {path: "design/wwf-magazine", element: <WWFMagazine />},
             {path: "*", element: <PageNotFound />}
         ]
     },

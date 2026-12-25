@@ -12,7 +12,7 @@ type Props = {
 
 export default function ProjectShowcase({title, imageUrl, href, mirrored = false, children}: Props) {
     const button = href.startsWith("/") ? (
-        <Link to={href} target="_blank"><button className="image-text-view-button">Bekijk &#8599;</button></Link>
+        <Link to={href}><button className="image-text-view-button">Bekijk &#8599;</button></Link>
     ) :
     (
         <a href={href} target="_blank"><button className="image-text-view-button">Bekijk &#8599;</button></a>
